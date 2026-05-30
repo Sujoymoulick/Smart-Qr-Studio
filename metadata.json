@@ -1,0 +1,6 @@
+{
+  "name": "Smart QR Studio",
+  "description": "Generate beautiful, custom QR codes instantly with dynamic styles, live dark mode/light mode preview, history, and offline export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

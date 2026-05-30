@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle Diagonal Tech Backdrop Line Glow -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#1E293B"
+        android:pathData="M20,20 L88,88" />
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#1E293B"
+        android:pathData="M88,20 L20,88" />
+
+    <!-- Stylized Modern QR Code Graphics Group centered in 66dp area -->
+    <!-- Locator Square 1 (Top Left) -->
+    <!-- Outer frame -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M24,24 h18 v18 h-18 z M27,27 v12 h12 v-12 z" />
+    <!-- Inner square -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M30,30 h6 v6 h-6 z" />
+
+    <!-- Locator Square 2 (Top Right) -->
+    <!-- Outer frame -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M66,24 h18 v18 h-18 z M69,27 v12 h12 v-12 z" />
+    <!-- Inner square -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M72,30 h6 v6 h-6 z" />
+
+    <!-- Locator Square 3 (Bottom Left) -->
+    <!-- Outer frame -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M24,66 h18 v18 h-18 z M27,69 v12 h12 v-12 z" />
+    <!-- Inner square -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M30,72 h6 v6 h-6 z" />
+
+    <!-- Decorative Data Pixels & Links in modern asymmetric tech style -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M48,24 h4 v4 h-4 z M54,24 h6 v4 h-6 z M48,30 h12 v4 h-12 z M48,38 h4 v4 h-4 z M56,38 h4 v4 h-4 z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M66,48 h4 v4 h-4 z M72,48 h12 v4 h-12 z M66,54 h6 v6 h-6 z M76,54 h8 v4 h-8 z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M48,66 h4 v4 h-4 z M54,66 h6 v4 h-6 z M48,72 h12 v4 h-12 z M48,80 h4 v4 h-4 z M56,80 h4 v4 h-4 z" />
+    
+    <!-- Custom Accent Scanner Chevron in bottom right representing smart scanner line -->
+    <path
+        android:strokeWidth="3"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M64,84 L84,84 L84,64" />
+
+</vector>
